@@ -31,4 +31,4 @@ $log({(2\pi )^{2}|{\boldsymbol {\Sigma }}|}) + ({\mathbf {y} }-{\boldsymbol {\th
 
 回転行列 $U$ の1列目と2列目はどちらも単位ベクトルで、両者は直交することから、 $u_1$ と $u_2$ で導出可能。
 
-また、 $\lambda_1$ 及び $\lambda_2$ は $\Lambda$ の体格成分である。
+また、 $\lambda_1$ 及び $\lambda_2$ は $\Lambda$ の対角成分である。
