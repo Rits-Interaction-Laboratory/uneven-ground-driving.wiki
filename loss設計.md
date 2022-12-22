@@ -8,6 +8,6 @@ $f_{\mathbf {X} } = {\frac {\exp \left(-{\frac {1}{2}}({\mathbf {x} }-{\boldsymb
 
 $-log(f_{\mathbf {X} }) = log({\sqrt {(2\pi )^{2}|{\boldsymbol {\Sigma }}|}}) + {\frac {1}{2}}({\mathbf {x} }-{\boldsymbol {\mu }})^{\mathrm {T} }{\boldsymbol {\Sigma }}^{-1}({\mathbf {x} }-{\boldsymbol {\mu }})$
 
-したがって、下式を損失関数とする。
+実際の移動量を ${\mathbf y} = (y_x, y_y)^{\mathrm {T} }$ 、推定した移動量を ${\boldsymbol {\theta }} = (\theta_x, \theta_y)^{\mathrm {T} }$ とすると、損失関数は以下のようになる。
 
-$log({(2\pi )^{2}|{\boldsymbol {\Sigma }}|}) + ({\mathbf {x} }-{\boldsymbol {\mu }})^{\mathrm {T} }{\boldsymbol {\Sigma }}^{-1}({\mathbf {x} }-{\boldsymbol {\mu }})$
+$log({(2\pi )^{2}|{\boldsymbol {\Sigma }}|}) + ({\mathbf {y} }-{\boldsymbol {\theta }})^{\mathrm {T} }{\boldsymbol {\Sigma }}^{-1}({\mathbf {y} }-{\boldsymbol {\theta }})$
