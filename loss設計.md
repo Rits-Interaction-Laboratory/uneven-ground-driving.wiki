@@ -18,10 +18,10 @@ $log({(2\pi )^{2}|{\boldsymbol {\Sigma }}|}) + ({\mathbf {y} }-{\boldsymbol {\th
 
 - $\theta_x$
 - $\theta_y$
-- $\lambda_1$
-  - $\lambda_1 >= 0$
-- $\lambda_2$
-  - $\lambda_2 >= 0$
+- $\xi_1$
+  - $\xi_1 = \frac{1}{\lambda_1} >= 0$
+- $\xi_2$
+  - $\xi_2 = \frac{1}{\lambda_2} >= 0$
 - $u_1$
   - $\sqrt{u_1^{2} + u_2^{2}} = 1$となるよう正規化される
 - $u_2$
