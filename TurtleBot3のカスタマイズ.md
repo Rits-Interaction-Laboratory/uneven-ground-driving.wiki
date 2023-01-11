@@ -501,7 +501,7 @@
           <geometry>
             <heightmap>
               <texture>
-                <diffuse>file://media/materials/textures/dirt_diffusespecular.png</diffuse>
+                <diffuse>file://media/materials/textures/flat_normal.png</diffuse>
                 <normal>file://media/materials/textures/flat_normal.png</normal>
                 <size>1</size>
               </texture>
