@@ -21,6 +21,7 @@ $ echo $GAZEBAO_RESOURCE_PATH
 ```
 
 この場合だと、heightmapのテクスチャ画像は`/usr/share/gazebo-11/media/materials/textures`配下に格納されています。
+
 worldファイルで好きなテクスチャ画像を指定すれば良いのですが、Gazeboを起動する前にキャッシュを削除しなければ反映されません。
 
 ```sh
